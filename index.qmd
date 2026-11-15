@@ -71,7 +71,7 @@ Comparar alternativas de intervención para identificar cuáles permiten alcanza
 
 ## Investigaciones
 
-Una selección de investigaciones aplicadas a la gestión empresarial y pública, con sus principales hallazgos, resultados y fuentes de información.
+Una selección de investigaciones aplicadas a la gestión pública, con sus principales hallazgos, resultados y fuentes de información.
 
 [Consultar proyectos →](proyectos.qmd)
 
