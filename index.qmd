@@ -42,7 +42,7 @@ Contrastar afirmaciones y determinar si las diferencias o relaciones observadas 
 
 #### Evaluación de impacto
 
-Estimar los efectos causales de programas, intervenciones y políticas públicas sobre la población beneficiaria.
+Estimar los efectos causales de programas, intervenciones y políticas públicas mediante diseños experimentales, como los ensayos controlados aleatorizados, y métodos cuasiexperimentales.
 
 #### Análisis predictivo
 
@@ -79,6 +79,6 @@ Una selección de investigaciones aplicadas a la gestión pública, con sus prin
 
 ## Metodología de trabajo
 
-El trabajo se organiza mediante un ciclo de análisis de datos de siete etapas, desde la definición de la pregunta de investigación hasta la comunicación de resultados.
+El trabajo se organiza mediante un ciclo de investigación y análisis de siete etapas, adaptable a estudios observacionales y experimentales, desde la definición del problema hasta la comunicación de resultados.
 
 [Consultar metodología →](metodologia.qmd)
