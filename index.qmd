@@ -46,7 +46,7 @@ Estimar los efectos causales de programas, intervenciones y políticas públicas
 
 #### Análisis predictivo
 
-Anticipar la demanda de servicios públicos, identificar riesgos y estimar comportamientos futuros mediante modelos estadísticos.
+Estimar comportamientos y resultados futuros mediante modelos estadísticos, como la demanda de servicios públicos y la identificación de riesgos.
 
 #### Análisis territorial
 
@@ -54,7 +54,7 @@ Examinar la distribución geográfica de los problemas públicos, las desigualda
 
 #### Simulación de escenarios
 
-Modelar posibles resultados de distintas decisiones gubernamentales y analizar sus consecuencias bajo diferentes supuestos.
+Explorar los posibles resultados de distintas decisiones gubernamentales bajo diferentes supuestos y condiciones.
 
 #### Análisis costo-beneficio
 
