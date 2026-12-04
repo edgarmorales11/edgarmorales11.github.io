@@ -7,6 +7,10 @@ title: "Bio"
        alt="Retrato de Edgar Morales">
 </div>
 
+::: {.text-center}
+[0009-0003-2347-7311](https://orcid.org/0009-0003-2347-7311)
+:::
+
 Soy licenciado en Sistemas Computacionales por la Universidad Autónoma de Baja California (UABC), con estudios de posgrado en Administración de Negocios en Pacífico Universidad. Mi formación combina conocimientos en sistemas de información, programación y gestión organizacional, con especial interés en el análisis de datos y su aplicación a los procesos de toma de decisiones.
 
 Mi trayectoria profesional comenzó con un proyecto de integración de sistemas para el área de telefonía pública y rural de Teléfonos de México, en la región noroeste del país. El trabajo consistió en integrar distintas bases de datos y desarrollar un tablero de indicadores para facilitar la consulta, organización y análisis de información en apoyo a las decisiones de la gerencia. Posteriormente, colaboré en la elaboración del manual de políticas y procedimientos de una institución universitaria, contribuyendo a la documentación y organización de sus procesos internos.
