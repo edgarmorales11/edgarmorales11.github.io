@@ -15,8 +15,8 @@ Más adelante, coordiné un proyecto de promoción nacional de CETYS Universidad
 
 El contacto con estas realidades despertó mi interés por las diferencias territoriales, las oportunidades educativas y los factores sociales y económicos que influyen en el desarrollo regional. A partir de estas experiencias surgió mi interés por comprender dichos fenómenos mediante el estudio sistemático de los datos y la evidencia empírica.
 
-Actualmente, mis intereses académicos se centran en la estadística, la programación, la ciencia de datos y la metodología de la investigación cuantitativa. Me interesa particularmente la aplicación de métodos estadísticos y computacionales al estudio de fenómenos sociales, económicos e institucionales, mediante diseños observacionales, experimentales y cuasiexperimentales.
+Actualmente, mis intereses académicos se centran en la investigación cuantitativa aplicada a políticas públicas, particularmente en el uso de métodos estadísticos y computacionales para estudiar fenómenos sociales, económicos e institucionales mediante diseños observacionales, experimentales y cuasiexperimentales.
 
-Asimismo, me interesa la enseñanza de estas disciplinas y la divulgación del conocimiento científico, mediante explicaciones teóricas, ejercicios prácticos y recursos educativos que faciliten el desarrollo del pensamiento estadístico y computacional.
+Mi actividad se orienta al desarrollo de investigaciones independientes y a la divulgación del conocimiento científico, con énfasis en el rigor metodológico, la evidencia empírica y el análisis crítico de los problemas públicos.
 
-Este sitio reúne proyectos de análisis, investigaciones y materiales educativos. Su propósito es compartir conocimiento de manera abierta, documentar los procesos metodológicos y promover la reproducibilidad, el pensamiento crítico y la comunicación clara de la evidencia científica.
+Este sitio reúne proyectos de análisis, investigaciones y publicaciones científicas. Su propósito es compartir conocimiento de manera abierta, promover la transparencia y la reproducibilidad de los procesos de investigación, y contribuir a la toma de decisiones basada en evidencia.
