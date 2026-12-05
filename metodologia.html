@@ -100,8 +100,8 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Inicio</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./proyectos.html"> 
-<span class="menu-text">Proyectos</span></a>
+    <a class="nav-link" href="./articulos.html"> 
+<span class="menu-text">Artículos</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link active" href="./metodologia.html" aria-current="page"> 
@@ -138,74 +138,114 @@ ul.task-list li input[type="checkbox"] {
 
 <section id="ciclo-de-investigación-y-análisis" class="level1">
 <h1>Ciclo de investigación y análisis</h1>
-<p>El ciclo de investigación y análisis organiza las principales etapas de una investigación cuantitativa, desde la definición del problema hasta la comunicación de resultados. Comprende estudios observacionales, experimentales y cuasiexperimentales, mediante el uso de datos primarios o secundarios y métodos estadísticos, con énfasis en el rigor metodológico, la transparencia y la reproducibilidad</p>
-<div class="ciclo-grid">
+<p>El ciclo de investigación y análisis organiza las etapas de la investigación cuantitativa aplicada a políticas públicas, desde la identificación del problema hasta la comunicación de los hallazgos. Integra la revisión de la literatura científica, la formulación de preguntas, el diseño de estudios observacionales, experimentales y cuasiexperimentales, y el análisis de datos primarios o secundarios.</p>
+<p>El proceso es iterativo: la evidencia disponible, la viabilidad del estudio y los resultados obtenidos pueden requerir regresar a etapas anteriores, reformular las preguntas o reconsiderar el diseño de investigación.</p>
+<style>
+/* Extensión del mosaico existente a nueve etapas, solo en esta página. */
+.ciclo-grid.ciclo-nueve .etapa-07 { --color-etapa: #527F70; }
+.ciclo-grid.ciclo-nueve .etapa-08 { --color-etapa: #70617D; }
+.ciclo-grid.ciclo-nueve .etapa-09 { --color-etapa: #34566B; }
+@media (min-width: 901px) {
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-07 { grid-column: span 9; }
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-08 { grid-column: span 11; }
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-09 { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .ciclo-grid.ciclo-nueve .ciclo-card[class*="etapa-"] { grid-column: 1 / -1; }
+}
+</style>
+<div class="ciclo-grid ciclo-nueve">
 <div class="ciclo-card etapa-01">
 <div class="ciclo-numero">
 01
 </div>
-<section id="definir-el-problema-y-las-preguntas-de-investigación" class="level3">
-<h3 class="anchored" data-anchor-id="definir-el-problema-y-las-preguntas-de-investigación">Definir el problema y las preguntas de investigación</h3>
-<p>Toda investigación comienza con la identificación y delimitación de un problema público. En esta etapa se formulan las preguntas de investigación, se establecen los objetivos y, cuando corresponde, se plantean hipótesis. También se identifican las variables e indicadores relevantes. Una definición precisa permite seleccionar el diseño de investigación y los métodos adecuados para responder las preguntas planteadas.</p>
+<section id="identificar-y-delimitar-el-problema-público" class="level3">
+<h3 class="anchored" data-anchor-id="identificar-y-delimitar-el-problema-público">Identificar y delimitar el problema público</h3>
+<p>Se identifica un fenómeno de relevancia social o institucional y se delimita su contexto territorial, temporal y poblacional. Se distinguen el problema público y el problema de conocimiento que se pretende investigar, considerando su importancia, los antecedentes disponibles y la viabilidad inicial del estudio.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-02">
 <div class="ciclo-numero">
 02
 </div>
-<section id="diseñar-el-estudio-y-obtener-los-datos" class="level3">
-<h3 class="anchored" data-anchor-id="diseñar-el-estudio-y-obtener-los-datos">Diseñar el estudio y obtener los datos</h3>
-<p>Se selecciona el diseño de investigación según los objetivos del estudio. En investigaciones observacionales se identifican fuentes de información, como encuestas, censos y registros administrativos, o se planifica la recolección de datos primarios. En estudios experimentales se definen las intervenciones, los grupos de comparación y los procedimientos de asignación aleatoria, como en los ensayos controlados aleatorizados. También se consideran la población, el tamaño de muestra, los indicadores y las condiciones necesarias para obtener resultados válidos.</p>
+<section id="revisar-la-literatura-científica" class="level3">
+<h3 class="anchored" data-anchor-id="revisar-la-literatura-científica">Revisar la literatura científica</h3>
+<p>Se localizan, seleccionan y evalúan investigaciones pertinentes. La lectura crítica y la síntesis de la evidencia permiten reconocer fundamentos teóricos, hallazgos, enfoques metodológicos, controversias y preguntas insuficientemente respondidas. Se documentan las fuentes y los criterios de búsqueda y selección de acuerdo con el tipo de revisión.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-03">
 <div class="ciclo-numero">
 03
 </div>
-<section id="importar-y-limpiar-datos" class="level3">
-<h3 class="anchored" data-anchor-id="importar-y-limpiar-datos">Importar y limpiar datos</h3>
-<p>Los conjuntos de datos se incorporan a herramientas de análisis estadístico para examinar su estructura, contenido y consistencia. Se identifican valores faltantes, registros duplicados, errores de codificación y otras posibles inconsistencias. En estudios experimentales también se verifica la integridad de la asignación a los grupos y la calidad de los registros. La limpieza busca asegurar que la información sea confiable y adecuada para las etapas posteriores.</p>
+<section id="formular-la-pregunta-y-justificar-la-contribución" class="level3">
+<h3 class="anchored" data-anchor-id="formular-la-pregunta-y-justificar-la-contribución">Formular la pregunta y justificar la contribución</h3>
+<p>Se precisan las preguntas y objetivos de investigación y, cuando corresponda, las hipótesis. Se justifica la contribución esperada a partir de la literatura existente, ya sea mediante nueva evidencia, una evaluación metodológica, una replicación justificada u otra aportación pertinente. Si la justificación es insuficiente, se reconsidera la propuesta.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-04">
 <div class="ciclo-numero">
 04
 </div>
-<section id="transformar-datos-y-construir-indicadores" class="level3">
-<h3 class="anchored" data-anchor-id="transformar-datos-y-construir-indicadores">Transformar datos y construir indicadores</h3>
-<p>Los datos se organizan y adaptan de acuerdo con los objetivos y el diseño de investigación. Esto puede incluir la selección y recodificación de variables, la integración de fuentes, la creación de indicadores y la agregación de observaciones. En estudios experimentales se conserva la correspondencia entre las unidades de asignación, los grupos de comparación y los resultados observados. El propósito es construir una estructura de datos consistente para el análisis estadístico.</p>
+<section id="diseñar-el-estudio" class="level3">
+<h3 class="anchored" data-anchor-id="diseñar-el-estudio">Diseñar el estudio</h3>
+<p>Se selecciona el diseño de investigación de acuerdo con las preguntas y los objetivos. Se definen la población, las unidades de análisis, las variables, los indicadores, la estrategia de muestreo y el plan de análisis, según corresponda. En estudios de evaluación de impacto se especifican la estrategia de identificación causal, los grupos de comparación y los supuestos necesarios para estimar efectos. Se consideran la ética, la validez y la viabilidad del diseño.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-05">
 <div class="ciclo-numero">
 05
 </div>
-<section id="analizar-y-visualizar" class="level3">
-<h3 class="anchored" data-anchor-id="analizar-y-visualizar">Analizar y visualizar</h3>
-<p>Se aplican métodos estadísticos para describir los datos, identificar patrones, explorar relaciones y comparar grupos o periodos. Según el diseño de investigación, también pueden realizarse pruebas de hipótesis y estimarse efectos de intervenciones. Las visualizaciones permiten representar distribuciones, tendencias, diferencias y resultados de manera comprensible. La selección de los métodos considera las preguntas de investigación, las características de los datos y los supuestos de cada técnica.</p>
+<section id="obtener-los-datos" class="level3">
+<h3 class="anchored" data-anchor-id="obtener-los-datos">Obtener los datos</h3>
+<p>Se identifican y evalúan fuentes secundarias, como censos, encuestas y registros administrativos, o se recopilan datos primarios conforme al diseño establecido. Se documentan la procedencia, la cobertura, las definiciones y las restricciones de uso de los datos, considerando su calidad, pertinencia y representatividad cuando corresponda.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-06">
 <div class="ciclo-numero">
 06
 </div>
-<section id="interpretar-y-validar" class="level3">
-<h3 class="anchored" data-anchor-id="interpretar-y-validar">Interpretar y validar</h3>
-<p>Los resultados se examinan considerando el contexto del problema público, los objetivos y el diseño de investigación. Se revisan los supuestos estadísticos, la consistencia de los hallazgos, la incertidumbre de las estimaciones y las posibles fuentes de sesgo. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones adicionales. Las conclusiones distinguen entre asociaciones y efectos causales, de acuerdo con la evidencia y las condiciones de validez de cada estudio.</p>
+<section id="preparar-y-transformar-los-datos" class="level3">
+<h3 class="anchored" data-anchor-id="preparar-y-transformar-los-datos">Preparar y transformar los datos</h3>
+<p>Se importan y examinan los datos para identificar inconsistencias, valores faltantes, duplicados y errores de codificación. Se realizan transformaciones, recodificaciones, integraciones de fuentes y construcciones de indicadores de acuerdo con el diseño. Se conservan los datos originales y se documentan las decisiones de procesamiento mediante procedimientos reproducibles.</p>
 </section>
 </div>
 <div class="ciclo-card etapa-07">
 <div class="ciclo-numero">
 07
 </div>
-<section id="comunicar-resultados" class="level3">
-<h3 class="anchored" data-anchor-id="comunicar-resultados">Comunicar resultados</h3>
-<p>Los principales hallazgos se presentan mediante informes, tablas, gráficos y otros recursos que faciliten su comprensión. La comunicación distingue entre resultados, interpretaciones, limitaciones e implicaciones para la toma de decisiones públicas. Se documentan las fuentes, los diseños de investigación, los métodos y los procedimientos empleados para favorecer la transparencia y la reproducibilidad. Cuando corresponde, se formulan recomendaciones fundamentadas en la evidencia obtenida.</p>
+<section id="analizar-y-visualizar" class="level3">
+<h3 class="anchored" data-anchor-id="analizar-y-visualizar">Analizar y visualizar</h3>
+<p>Se aplican métodos descriptivos, exploratorios e inferenciales según las preguntas de investigación y las características de los datos. Cuando el diseño lo permite, se estiman efectos causales. Se presentan tablas, gráficos, estimaciones y medidas de incertidumbre pertinentes, distinguiendo los análisis exploratorios de los confirmatorios.</p>
 </section>
 </div>
-
-
+<div class="ciclo-card etapa-08">
+<div class="ciclo-numero">
+08
 </div>
+<section id="interpretar-y-validar" class="level3">
+<h3 class="anchored" data-anchor-id="interpretar-y-validar">Interpretar y validar</h3>
+<p>Se contrastan los hallazgos con la literatura, los objetivos y el contexto del problema público. Se examinan los supuestos estadísticos, la incertidumbre, las posibles fuentes de sesgo y las limitaciones del estudio. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones de robustez. Las conclusiones distinguen las asociaciones de los efectos causales y respetan el alcance de la evidencia.</p>
+</section>
+</div>
+<div class="ciclo-card etapa-09">
+<div class="ciclo-numero">
+09
+</div>
+<section id="redactar-y-comunicar-los-resultados" class="level3">
+<h3 class="anchored" data-anchor-id="redactar-y-comunicar-los-resultados">Redactar y comunicar los resultados</h3>
+<p>Se integran los fundamentos teóricos, los métodos, los resultados y su discusión en artículos científicos, documentos de trabajo o informes técnicos. Se incorporan citas, tablas, visualizaciones y código cuando resulta pertinente, y se documentan los datos y procedimientos para facilitar la reproducibilidad dentro de las restricciones éticas y legales. Se distinguen los hallazgos de sus interpretaciones, se explicitan las limitaciones y se formulan, cuando corresponda, implicaciones para las políticas públicas sustentadas en la evidencia.</p>
+</section>
+</div>
+</div>
+<section id="principios-transversales" class="level2">
+<h2 class="anchored" data-anchor-id="principios-transversales">Principios transversales</h2>
+<p><strong>Ética.</strong> Proteger la privacidad y los derechos de las personas, respetar las condiciones de acceso y uso de los datos y actuar con integridad científica.</p>
+<p><strong>Rigor metodológico.</strong> Asegurar la coherencia entre las preguntas, el diseño, los métodos, la evidencia y las conclusiones.</p>
+<p><strong>Transparencia.</strong> Documentar las fuentes, las decisiones metodológicas, los supuestos y las limitaciones, incluyendo los resultados que no respaldan las expectativas iniciales.</p>
+<p><strong>Reproducibilidad.</strong> Conservar y organizar los datos, el código y la documentación necesarios para verificar los resultados computacionales, y compartirlos cuando las condiciones de acceso, privacidad y licenciamiento lo permitan.</p>
+
+
+</section>
 </section>
 
 </main> <!-- /main -->

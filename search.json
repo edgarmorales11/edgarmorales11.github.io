@@ -7,20 +7,6 @@
     "text": "ORCID: 0009-0003-2347-7311\n\nSoy licenciado en Sistemas Computacionales por la Universidad Autónoma de Baja California (UABC), con estudios de posgrado en Administración de Negocios en Pacífico Universidad. Mi formación combina conocimientos en sistemas de información, programación y gestión organizacional, con especial interés en el análisis de datos y su aplicación a los procesos de toma de decisiones.\nMi trayectoria profesional comenzó con un proyecto de integración de sistemas para el área de telefonía pública y rural de Teléfonos de México, en la región noroeste del país. El trabajo consistió en integrar distintas bases de datos y desarrollar un tablero de indicadores para facilitar la consulta, organización y análisis de información en apoyo a las decisiones de la gerencia. Posteriormente, colaboré en la elaboración del manual de políticas y procedimientos de una institución universitaria, contribuyendo a la documentación y organización de sus procesos internos.\nMás adelante, coordiné un proyecto de promoción nacional de CETYS Universidad, vinculado con una iniciativa de desarrollo económico de Baja California orientada a la atracción y formación de talento para atender las necesidades de la industria regional. Esta experiencia me permitió visitar distintas ciudades de México, conocer estudiantes de diversos contextos sociales y económicos, e investigar las características de las regiones donde se desarrollaban las actividades del proyecto.\nEl contacto con estas realidades despertó mi interés por las diferencias territoriales, las oportunidades educativas y los factores sociales y económicos que influyen en el desarrollo regional. A partir de estas experiencias surgió mi interés por comprender dichos fenómenos mediante el estudio sistemático de los datos y la evidencia empírica.\nActualmente, mis intereses académicos se centran en la investigación cuantitativa aplicada a políticas públicas, particularmente en el uso de métodos estadísticos y computacionales para estudiar fenómenos sociales, económicos e institucionales mediante diseños observacionales, experimentales y cuasiexperimentales.\nMi actividad se orienta al desarrollo de investigaciones independientes y a la divulgación del conocimiento científico, con énfasis en el rigor metodológico, la evidencia empírica y el análisis crítico de los problemas públicos.\nEste sitio reúne proyectos de análisis, investigaciones y publicaciones científicas. Su propósito es compartir conocimiento de manera abierta, promover la transparencia y la reproducibilidad de los procesos de investigación, y contribuir a la toma de decisiones basada en evidencia."
   },
   {
-    "objectID": "metodologia.html",
-    "href": "metodologia.html",
-    "title": "Metodología",
-    "section": "",
-    "text": "Ciclo de investigación y análisis\nEl ciclo de investigación y análisis organiza las principales etapas de una investigación cuantitativa, desde la definición del problema hasta la comunicación de resultados. Comprende estudios observacionales, experimentales y cuasiexperimentales, mediante el uso de datos primarios o secundarios y métodos estadísticos, con énfasis en el rigor metodológico, la transparencia y la reproducibilidad\n\n\n\n01\n\n\nDefinir el problema y las preguntas de investigación\nToda investigación comienza con la identificación y delimitación de un problema público. En esta etapa se formulan las preguntas de investigación, se establecen los objetivos y, cuando corresponde, se plantean hipótesis. También se identifican las variables e indicadores relevantes. Una definición precisa permite seleccionar el diseño de investigación y los métodos adecuados para responder las preguntas planteadas.\n\n\n\n\n02\n\n\nDiseñar el estudio y obtener los datos\nSe selecciona el diseño de investigación según los objetivos del estudio. En investigaciones observacionales se identifican fuentes de información, como encuestas, censos y registros administrativos, o se planifica la recolección de datos primarios. En estudios experimentales se definen las intervenciones, los grupos de comparación y los procedimientos de asignación aleatoria, como en los ensayos controlados aleatorizados. También se consideran la población, el tamaño de muestra, los indicadores y las condiciones necesarias para obtener resultados válidos.\n\n\n\n\n03\n\n\nImportar y limpiar datos\nLos conjuntos de datos se incorporan a herramientas de análisis estadístico para examinar su estructura, contenido y consistencia. Se identifican valores faltantes, registros duplicados, errores de codificación y otras posibles inconsistencias. En estudios experimentales también se verifica la integridad de la asignación a los grupos y la calidad de los registros. La limpieza busca asegurar que la información sea confiable y adecuada para las etapas posteriores.\n\n\n\n\n04\n\n\nTransformar datos y construir indicadores\nLos datos se organizan y adaptan de acuerdo con los objetivos y el diseño de investigación. Esto puede incluir la selección y recodificación de variables, la integración de fuentes, la creación de indicadores y la agregación de observaciones. En estudios experimentales se conserva la correspondencia entre las unidades de asignación, los grupos de comparación y los resultados observados. El propósito es construir una estructura de datos consistente para el análisis estadístico.\n\n\n\n\n05\n\n\nAnalizar y visualizar\nSe aplican métodos estadísticos para describir los datos, identificar patrones, explorar relaciones y comparar grupos o periodos. Según el diseño de investigación, también pueden realizarse pruebas de hipótesis y estimarse efectos de intervenciones. Las visualizaciones permiten representar distribuciones, tendencias, diferencias y resultados de manera comprensible. La selección de los métodos considera las preguntas de investigación, las características de los datos y los supuestos de cada técnica.\n\n\n\n\n06\n\n\nInterpretar y validar\nLos resultados se examinan considerando el contexto del problema público, los objetivos y el diseño de investigación. Se revisan los supuestos estadísticos, la consistencia de los hallazgos, la incertidumbre de las estimaciones y las posibles fuentes de sesgo. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones adicionales. Las conclusiones distinguen entre asociaciones y efectos causales, de acuerdo con la evidencia y las condiciones de validez de cada estudio.\n\n\n\n\n07\n\n\nComunicar resultados\nLos principales hallazgos se presentan mediante informes, tablas, gráficos y otros recursos que faciliten su comprensión. La comunicación distingue entre resultados, interpretaciones, limitaciones e implicaciones para la toma de decisiones públicas. Se documentan las fuentes, los diseños de investigación, los métodos y los procedimientos empleados para favorecer la transparencia y la reproducibilidad. Cuando corresponde, se formulan recomendaciones fundamentadas en la evidencia obtenida."
-  },
-  {
-    "objectID": "herramientas.html",
-    "href": "herramientas.html",
-    "title": "Herramientas",
-    "section": "",
-    "text": "Colección de paquetes de R para la importación, transformación, visualización y análisis de datos.\n\n  dplyr \n  ggplot2 \n  tidyr \n  readr \n  purrr \n  tibble \n  stringr \n  forcats \n  lubridate"
-  },
-  {
     "objectID": "index.html#áreas-de-análisis",
     "href": "index.html#áreas-de-análisis",
     "title": "Inicio",
@@ -32,7 +18,7 @@
     "href": "index.html#investigaciones",
     "title": "Inicio",
     "section": "Investigaciones",
-    "text": "Investigaciones\nUna selección de investigaciones aplicadas a la gestión pública, con sus principales hallazgos, resultados y fuentes de información.\nConsultar proyectos →"
+    "text": "Investigaciones\nUna selección de investigaciones aplicadas a la gestión pública, con sus principales hallazgos, resultados y fuentes de información.\nConsultar articulos →"
   },
   {
     "objectID": "index.html#metodología-de-trabajo",
@@ -42,10 +28,17 @@
     "text": "Metodología de trabajo\nEl trabajo se organiza mediante un ciclo de investigación y análisis de siete etapas, adaptable a estudios observacionales y experimentales, desde la definición del problema hasta la comunicación de resultados.\nConsultar metodología →"
   },
   {
-    "objectID": "proyectos.html",
-    "href": "proyectos.html",
-    "title": "Proyectos",
+    "objectID": "herramientas.html",
+    "href": "herramientas.html",
+    "title": "Herramientas",
     "section": "",
-    "text": "Aquí publicaré mis investigaciones cuantitativas aplicadas a políticas públicas."
+    "text": "Colección de paquetes de R para la importación, transformación, visualización y análisis de datos.\n\n  dplyr \n  ggplot2 \n  tidyr \n  readr \n  purrr \n  tibble \n  stringr \n  forcats \n  lubridate"
+  },
+  {
+    "objectID": "metodologia.html#principios-transversales",
+    "href": "metodologia.html#principios-transversales",
+    "title": "Metodología",
+    "section": "Principios transversales",
+    "text": "Principios transversales\nÉtica. Proteger la privacidad y los derechos de las personas, respetar las condiciones de acceso y uso de los datos y actuar con integridad científica.\nRigor metodológico. Asegurar la coherencia entre las preguntas, el diseño, los métodos, la evidencia y las conclusiones.\nTransparencia. Documentar las fuentes, las decisiones metodológicas, los supuestos y las limitaciones, incluyendo los resultados que no respaldan las expectativas iniciales.\nReproducibilidad. Conservar y organizar los datos, el código y la documentación necesarios para verificar los resultados computacionales, y compartirlos cuando las condiciones de acceso, privacidad y licenciamiento lo permitan."
   }
 ]
