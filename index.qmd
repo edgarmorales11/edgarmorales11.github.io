@@ -16,10 +16,10 @@ R / ESTADÍSTICA / INVESTIGACIÓN
 
 # Investigación cuantitativa aplicada a políticas públicas
 
-Aplicamos métodos cuantitativos para estudiar problemas reales del gobierno, generar evidencia y apoyar la toma de decisiones en la administración pública.
+Aplico métodos cuantitativos para estudiar problemas reales del gobierno, generar evidencia y apoyar la toma de decisiones en la administración pública.
 
 ::: hero-actions
-[Explorar proyectos](proyectos.qmd){.btn .btn-primary}
+[Explorar artículos](art.qmd){.btn .btn-primary}
 
 [Conocer la metodología](metodologia.qmd){.btn .btn-outline-secondary}
 :::
@@ -73,7 +73,7 @@ Comparar alternativas de intervención para identificar cuáles permiten alcanza
 
 Una selección de investigaciones aplicadas a la gestión pública, con sus principales hallazgos, resultados y fuentes de información.
 
-[Consultar proyectos →](proyectos.qmd)
+[Consultar articulos →](articulos.qmd)
 
 ---
 

@@ -862,3 +862,12 @@ body:has(.bio-hexagono) #title-block-header {
     50% 0.6%
   );
 }
+
+#title-block-header {
+  margin-bottom: 3rem !important;
+}
+
+h2 {
+  color: #A32132 !important;
+  margin-top: 2.5rem !important;
+}

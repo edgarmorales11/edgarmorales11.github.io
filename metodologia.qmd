@@ -1,4 +1,3 @@
-
 ---
 title: "Metodología"
 page-layout: full
@@ -9,65 +8,109 @@ title-block-style: none
 
 # Ciclo de investigación y análisis
 
-El ciclo de investigación y análisis organiza las principales etapas de una investigación cuantitativa, desde la definición del problema hasta la comunicación de resultados. Comprende estudios observacionales, experimentales y cuasiexperimentales, mediante el uso de datos primarios o secundarios y métodos estadísticos, con énfasis en el rigor metodológico, la transparencia y la reproducibilidad
+El ciclo de investigación y análisis organiza las etapas de la investigación cuantitativa aplicada a políticas públicas, desde la identificación del problema hasta la comunicación de los hallazgos. Integra la revisión de la literatura científica, la formulación de preguntas, el diseño de estudios observacionales, experimentales y cuasiexperimentales, y el análisis de datos primarios o secundarios.
 
-::: {.ciclo-grid}
+El proceso es iterativo: la evidencia disponible, la viabilidad del estudio y los resultados obtenidos pueden requerir regresar a etapas anteriores, reformular las preguntas o reconsiderar el diseño de investigación.
+
+```{=html}
+<style>
+/* Extensión del mosaico existente a nueve etapas, solo en esta página. */
+.ciclo-grid.ciclo-nueve .etapa-07 { --color-etapa: #527F70; }
+.ciclo-grid.ciclo-nueve .etapa-08 { --color-etapa: #70617D; }
+.ciclo-grid.ciclo-nueve .etapa-09 { --color-etapa: #34566B; }
+@media (min-width: 901px) {
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-07 { grid-column: span 9; }
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-08 { grid-column: span 11; }
+  .ciclo-grid.ciclo-nueve .ciclo-card.etapa-09 { grid-column: 1 / -1; }
+}
+@media (max-width: 900px) {
+  .ciclo-grid.ciclo-nueve .ciclo-card[class*="etapa-"] { grid-column: 1 / -1; }
+}
+</style>
+```
+
+:::: {.ciclo-grid .ciclo-nueve}
 
 ::: {.ciclo-card .etapa-01}
 <div class="ciclo-numero">01</div>
 
-### Definir el problema y las preguntas de investigación
+### Identificar y delimitar el problema público
 
-Toda investigación comienza con la identificación y delimitación de un problema público. En esta etapa se formulan las preguntas de investigación, se establecen los objetivos y, cuando corresponde, se plantean hipótesis. También se identifican las variables e indicadores relevantes. Una definición precisa permite seleccionar el diseño de investigación y los métodos adecuados para responder las preguntas planteadas.
+Se identifica un fenómeno de relevancia social o institucional y se delimita su contexto territorial, temporal y poblacional. Se distinguen el problema público y el problema de conocimiento que se pretende investigar, considerando su importancia, los antecedentes disponibles y la viabilidad inicial del estudio.
 :::
 
 ::: {.ciclo-card .etapa-02}
 <div class="ciclo-numero">02</div>
 
-### Diseñar el estudio y obtener los datos
+### Revisar la literatura científica
 
-Se selecciona el diseño de investigación según los objetivos del estudio. En investigaciones observacionales se identifican fuentes de información, como encuestas, censos y registros administrativos, o se planifica la recolección de datos primarios. En estudios experimentales se definen las intervenciones, los grupos de comparación y los procedimientos de asignación aleatoria, como en los ensayos controlados aleatorizados. También se consideran la población, el tamaño de muestra, los indicadores y las condiciones necesarias para obtener resultados válidos.
+Se localizan, seleccionan y evalúan investigaciones pertinentes. La lectura crítica y la síntesis de la evidencia permiten reconocer fundamentos teóricos, hallazgos, enfoques metodológicos, controversias y preguntas insuficientemente respondidas. Se documentan las fuentes y los criterios de búsqueda y selección de acuerdo con el tipo de revisión.
 :::
 
 ::: {.ciclo-card .etapa-03}
 <div class="ciclo-numero">03</div>
 
-### Importar y limpiar datos 
+### Formular la pregunta y justificar la contribución
 
-Los conjuntos de datos se incorporan a herramientas de análisis estadístico para examinar su estructura, contenido y consistencia. Se identifican valores faltantes, registros duplicados, errores de codificación y otras posibles inconsistencias. En estudios experimentales también se verifica la integridad de la asignación a los grupos y la calidad de los registros. La limpieza busca asegurar que la información sea confiable y adecuada para las etapas posteriores.
+Se precisan las preguntas y objetivos de investigación y, cuando corresponda, las hipótesis. Se justifica la contribución esperada a partir de la literatura existente, ya sea mediante nueva evidencia, una evaluación metodológica, una replicación justificada u otra aportación pertinente. Si la justificación es insuficiente, se reconsidera la propuesta.
 :::
 
 ::: {.ciclo-card .etapa-04}
 <div class="ciclo-numero">04</div>
 
-### Transformar datos y construir indicadores
+### Diseñar el estudio
 
-Los datos se organizan y adaptan de acuerdo con los objetivos y el diseño de investigación. Esto puede incluir la selección y recodificación de variables, la integración de fuentes, la creación de indicadores y la agregación de observaciones. En estudios experimentales se conserva la correspondencia entre las unidades de asignación, los grupos de comparación y los resultados observados. El propósito es construir una estructura de datos consistente para el análisis estadístico.
+Se selecciona el diseño de investigación de acuerdo con las preguntas y los objetivos. Se definen la población, las unidades de análisis, las variables, los indicadores, la estrategia de muestreo y el plan de análisis, según corresponda. En estudios de evaluación de impacto se especifican la estrategia de identificación causal, los grupos de comparación y los supuestos necesarios para estimar efectos. Se consideran la ética, la validez y la viabilidad del diseño.
 :::
 
 ::: {.ciclo-card .etapa-05}
 <div class="ciclo-numero">05</div>
 
-### Analizar y visualizar
+### Obtener los datos
 
-Se aplican métodos estadísticos para describir los datos, identificar patrones, explorar relaciones y comparar grupos o periodos. Según el diseño de investigación, también pueden realizarse pruebas de hipótesis y estimarse efectos de intervenciones. Las visualizaciones permiten representar distribuciones, tendencias, diferencias y resultados de manera comprensible. La selección de los métodos considera las preguntas de investigación, las características de los datos y los supuestos de cada técnica.
+Se identifican y evalúan fuentes secundarias, como censos, encuestas y registros administrativos, o se recopilan datos primarios conforme al diseño establecido. Se documentan la procedencia, la cobertura, las definiciones y las restricciones de uso de los datos, considerando su calidad, pertinencia y representatividad cuando corresponda.
 :::
 
 ::: {.ciclo-card .etapa-06}
 <div class="ciclo-numero">06</div>
 
-### Interpretar y validar
+### Preparar y transformar los datos
 
-Los resultados se examinan considerando el contexto del problema público, los objetivos y el diseño de investigación. Se revisan los supuestos estadísticos, la consistencia de los hallazgos, la incertidumbre de las estimaciones y las posibles fuentes de sesgo. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones adicionales. Las conclusiones distinguen entre asociaciones y efectos causales, de acuerdo con la evidencia y las condiciones de validez de cada estudio.
+Se importan y examinan los datos para identificar inconsistencias, valores faltantes, duplicados y errores de codificación. Se realizan transformaciones, recodificaciones, integraciones de fuentes y construcciones de indicadores de acuerdo con el diseño. Se conservan los datos originales y se documentan las decisiones de procesamiento mediante procedimientos reproducibles.
 :::
 
 ::: {.ciclo-card .etapa-07}
 <div class="ciclo-numero">07</div>
 
-### Comunicar resultados
+### Analizar y visualizar
 
-Los principales hallazgos se presentan mediante informes, tablas, gráficos y otros recursos que faciliten su comprensión. La comunicación distingue entre resultados, interpretaciones, limitaciones e implicaciones para la toma de decisiones públicas. Se documentan las fuentes, los diseños de investigación, los métodos y los procedimientos empleados para favorecer la transparencia y la reproducibilidad. Cuando corresponde, se formulan recomendaciones fundamentadas en la evidencia obtenida.
+Se aplican métodos descriptivos, exploratorios e inferenciales según las preguntas de investigación y las características de los datos. Cuando el diseño lo permite, se estiman efectos causales. Se presentan tablas, gráficos, estimaciones y medidas de incertidumbre pertinentes, distinguiendo los análisis exploratorios de los confirmatorios.
 :::
 
+::: {.ciclo-card .etapa-08}
+<div class="ciclo-numero">08</div>
 
+### Interpretar y validar
 
+Se contrastan los hallazgos con la literatura, los objetivos y el contexto del problema público. Se examinan los supuestos estadísticos, la incertidumbre, las posibles fuentes de sesgo y las limitaciones del estudio. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones de robustez. Las conclusiones distinguen las asociaciones de los efectos causales y respetan el alcance de la evidencia.
+:::
+
+::: {.ciclo-card .etapa-09}
+<div class="ciclo-numero">09</div>
+
+### Redactar y comunicar los resultados
+
+Se integran los fundamentos teóricos, los métodos, los resultados y su discusión en artículos científicos, documentos de trabajo o informes técnicos. Se incorporan citas, tablas, visualizaciones y código cuando resulta pertinente, y se documentan los datos y procedimientos para facilitar la reproducibilidad dentro de las restricciones éticas y legales. Se distinguen los hallazgos de sus interpretaciones, se explicitan las limitaciones y se formulan, cuando corresponda, implicaciones para las políticas públicas sustentadas en la evidencia.
+:::
+
+::::
+
+## Principios transversales
+
+**Ética.** Proteger la privacidad y los derechos de las personas, respetar las condiciones de acceso y uso de los datos y actuar con integridad científica.
+
+**Rigor metodológico.** Asegurar la coherencia entre las preguntas, el diseño, los métodos, la evidencia y las conclusiones.
+
+**Transparencia.** Documentar las fuentes, las decisiones metodológicas, los supuestos y las limitaciones, incluyendo los resultados que no respaldan las expectativas iniciales.
+
+**Reproducibilidad.** Conservar y organizar los datos, el código y la documentación necesarios para verificar los resultados computacionales, y compartirlos cuando las condiciones de acceso, privacidad y licenciamiento lo permitan.

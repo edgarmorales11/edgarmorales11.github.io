@@ -10,8 +10,8 @@ website:
     right:
       - href: index.qmd
         text: Inicio
-      - href: proyectos.qmd
-        text: Proyectos
+      - href: articulos.qmd
+        text: Artículos
       - href: metodologia.qmd
         text: Metodología
       - href: herramientas.qmd

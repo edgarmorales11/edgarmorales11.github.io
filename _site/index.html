@@ -100,8 +100,8 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Inicio</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./proyectos.html"> 
-<span class="menu-text">Proyectos</span></a>
+    <a class="nav-link" href="./articulos.html"> 
+<span class="menu-text">Artículos</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./metodologia.html"> 
@@ -143,9 +143,9 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="investigación-cuantitativa-aplicada-a-políticas-públicas" class="level1">
 <h1>Investigación cuantitativa aplicada a políticas públicas</h1>
-<p>Aplicamos métodos cuantitativos para estudiar problemas reales del gobierno, generar evidencia y apoyar la toma de decisiones en la administración pública.</p>
+<p>Aplico métodos cuantitativos para estudiar problemas reales del gobierno, generar evidencia y apoyar la toma de decisiones en la administración pública.</p>
 <div class="hero-actions">
-<p><a href="./proyectos.html" class="btn btn-primary">Explorar proyectos</a></p>
+<p><a href="art.qmd" class="btn btn-primary">Explorar artículos</a></p>
 <p><a href="./metodologia.html" class="btn btn-outline-secondary">Conocer la metodología</a></p>
 </div>
 </section>
@@ -190,7 +190,7 @@ ul.task-list li input[type="checkbox"] {
 <section id="investigaciones" class="level2">
 <h2 class="anchored" data-anchor-id="investigaciones">Investigaciones</h2>
 <p>Una selección de investigaciones aplicadas a la gestión pública, con sus principales hallazgos, resultados y fuentes de información.</p>
-<p><a href="./proyectos.html">Consultar proyectos →</a></p>
+<p><a href="./articulos.html">Consultar articulos →</a></p>
 <hr>
 </section>
 <section id="metodología-de-trabajo" class="level2">
@@ -276,7 +276,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp("https:\/\/edgarmorales11\.github\.io\/");
+        var filterRegex = new RegExp('/' + window.location.host + '/');
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
