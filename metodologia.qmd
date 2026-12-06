@@ -8,7 +8,7 @@ title-block-style: none
 
 # Ciclo de investigación y análisis
 
-El ciclo de investigación y análisis organiza las etapas de la investigación cuantitativa aplicada a políticas públicas, desde la identificación del problema hasta la comunicación de los hallazgos. Integra la revisión de la literatura científica, la formulación de preguntas, el diseño de estudios observacionales, experimentales y cuasiexperimentales, y el análisis de datos primarios o secundarios.
+El ciclo de investigación y análisis organiza las etapas de la investigación cuantitativa, desde la identificación del problema hasta la comunicación de los hallazgos. Integra la revisión de la literatura científica, la formulación de preguntas, el diseño de estudios observacionales, experimentales y cuasiexperimentales, y el análisis de datos primarios o secundarios.
 
 El proceso es iterativo: la evidencia disponible, la viabilidad del estudio y los resultados obtenidos pueden requerir regresar a etapas anteriores, reformular las preguntas o reconsiderar el diseño de investigación.
 
@@ -34,9 +34,9 @@ El proceso es iterativo: la evidencia disponible, la viabilidad del estudio y lo
 ::: {.ciclo-card .etapa-01}
 <div class="ciclo-numero">01</div>
 
-### Identificar y delimitar el problema público
+### Identificar y delimitar el problema de investigación
 
-Se identifica un fenómeno de relevancia social o institucional y se delimita su contexto territorial, temporal y poblacional. Se distinguen el problema público y el problema de conocimiento que se pretende investigar, considerando su importancia, los antecedentes disponibles y la viabilidad inicial del estudio.
+Se identifica un fenómeno de relevancia social o institucional y se delimita su contexto territorial, temporal y poblacional. Se distingue el fenómeno de interés del problema de conocimiento que se pretende investigar, considerando su importancia, los antecedentes disponibles y la viabilidad inicial del estudio.
 :::
 
 ::: {.ciclo-card .etapa-02}
@@ -92,7 +92,7 @@ Se aplican métodos descriptivos, exploratorios e inferenciales según las pregu
 
 ### Interpretar y validar
 
-Se contrastan los hallazgos con la literatura, los objetivos y el contexto del problema público. Se examinan los supuestos estadísticos, la incertidumbre, las posibles fuentes de sesgo y las limitaciones del estudio. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones de robustez. Las conclusiones distinguen las asociaciones de los efectos causales y respetan el alcance de la evidencia.
+Se contrastan los hallazgos con la literatura, los objetivos y el contexto del problema de investigación. Se examinan los supuestos estadísticos, la incertidumbre, las posibles fuentes de sesgo y las limitaciones del estudio. Cuando corresponde, se realizan análisis de sensibilidad y comprobaciones de robustez. Las conclusiones distinguen las asociaciones de los efectos causales y respetan el alcance de la evidencia.
 :::
 
 ::: {.ciclo-card .etapa-09}
@@ -100,7 +100,7 @@ Se contrastan los hallazgos con la literatura, los objetivos y el contexto del p
 
 ### Redactar y comunicar los resultados
 
-Se integran los fundamentos teóricos, los métodos, los resultados y su discusión en artículos científicos, documentos de trabajo o informes técnicos. Se incorporan citas, tablas, visualizaciones y código cuando resulta pertinente, y se documentan los datos y procedimientos para facilitar la reproducibilidad dentro de las restricciones éticas y legales. Se distinguen los hallazgos de sus interpretaciones, se explicitan las limitaciones y se formulan, cuando corresponda, implicaciones para las políticas públicas sustentadas en la evidencia.
+Se integran los fundamentos teóricos, los métodos, los resultados y su discusión en artículos científicos, documentos de trabajo o informes técnicos. Se incorporan citas, tablas, visualizaciones y código cuando resulta pertinente, y se documentan los datos y procedimientos para facilitar la reproducibilidad dentro de las restricciones éticas y legales. Se distinguen los hallazgos de sus interpretaciones, se explicitan las limitaciones y se formulan, cuando corresponda, implicaciones teóricas, institucionales o prácticas sustentadas en la evidencia.
 :::
 
 ::::
