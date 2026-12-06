@@ -4,41 +4,41 @@
     "href": "sobre-mi.html",
     "title": "Bio",
     "section": "",
-    "text": "Soy licenciado en Sistemas Computacionales por la Universidad Autónoma de Baja California (UABC), con estudios de posgrado en Administración de Negocios en Pacífico Universidad. Mi formación combina conocimientos en sistemas de información, programación y gestión organizacional, con especial interés en el análisis de datos y su aplicación a los procesos de toma de decisiones.\nMi trayectoria profesional comenzó con un proyecto de integración de sistemas para el área de telefonía pública y rural de Teléfonos de México, en la región noroeste del país. El trabajo consistió en integrar distintas bases de datos y desarrollar un tablero de indicadores para facilitar la consulta y el análisis de información para la toma de decisiones de la gerencia.\nUna parte importante de mi vida profesional se ha desarrollado en el ámbito de la educación superior. En Pacífico Universidad trabajé en la apertura del mercado del MBA dirigido al sector salud y como coordinador de Educación Continua. En CETYS Universidad coordiné un proyecto de promoción nacional vinculado con una iniciativa de desarrollo económico de Baja California, orientada a la atracción y formación de talento para atender las necesidades de la industria regional. Este proyecto me dio la oportunidad de recorrer distintas ciudades de México, conversar con estudiantes y conocer de cerca la realidad económica y educativa de diferentes regiones del país.\nEl contacto con estas realidades despertó mi interés por las diferencias territoriales, las oportunidades educativas y los factores sociales y económicos que influyen en el desarrollo regional. Estas experiencias me llevaron a buscar una comprensión más profunda de dichos fenómenos mediante el estudio sistemático de los datos y la evidencia empírica.\nActualmente, mis intereses de investigación se centran en la educación superior y el desarrollo económico regional, particularmente en la formación de capital humano, la vinculación entre las universidades y el entorno económico, la innovación y las oportunidades de acceso a la educación superior. Me interesa estudiar estos fenómenos mediante métodos estadísticos y computacionales, procurando que las conclusiones estén respaldadas por la evidencia.\nDedico parte de mi tiempo a la investigación independiente, la divulgación del conocimiento científico y mi preparación para la docencia universitaria.\nEste sitio es un espacio donde comparto mis investigaciones, los métodos que utilizo y mis avances en el estudio de la educación superior y el desarrollo económico."
+    "text": "I hold a bachelor’s degree in Computer Systems from Universidad Autónoma de Baja California (UABC), with graduate studies in Business Administration at Pacífico Universidad. My academic background combines information systems, programming, and organizational management, with a particular interest in data analysis and its application to decision-making.\nMy professional career began with a systems integration project for the public and rural telephone services division of Teléfonos de México in northwestern Mexico. The project involved integrating multiple databases and developing a dashboard of performance indicators to help management access and analyze information for decision-making.\nA significant part of my professional career has been in higher education. At Pacífico Universidad, I worked to establish a market for the MBA program among healthcare professionals and served as Continuing Education Coordinator. At CETYS Universidad, I coordinated a nationwide educational outreach project associated with an economic development initiative in Baja California aimed at attracting and developing talent to meet the needs of regional industry. This project gave me the opportunity to travel to cities across Mexico, speak with students, and gain firsthand insight into economic and educational conditions in different parts of the country.\nThese experiences sparked my interest in geographic disparities, educational opportunities, and the social and economic factors that shape regional development. They led me to seek a deeper understanding of these phenomena through the systematic study of data and empirical evidence.\nMy current research interests focus on higher education and regional economic development, particularly human capital formation, the relationship between universities and the broader economy, innovation, and access to higher education. I seek to study these phenomena using statistical and computational methods, with an emphasis on drawing conclusions supported by evidence.\nI devote part of my time to independent research, sharing scientific knowledge, and preparing for university teaching.\nThis website is a space where I share my research, the methods I use, and my progress in studying higher education and economic development."
   },
   {
-    "objectID": "index.html#ejes-de-investigación",
-    "href": "index.html#ejes-de-investigación",
-    "title": "Inicio",
-    "section": "Ejes de investigación",
-    "text": "Ejes de investigación\n\nEducación superior\nOferta educativa, cobertura, permanencia y resultados educativos.\n\n\nCapital humano\nFormación profesional, competencias, empleabilidad y productividad.\n\n\nDesarrollo económico regional\nInnovación, competitividad, mercado laboral y vinculación universidad-empresa.\n\n\nOportunidades educativas\nAcceso a la educación superior y condiciones socioeconómicas y territoriales."
+    "objectID": "index.html#research-areas",
+    "href": "index.html#research-areas",
+    "title": "Home",
+    "section": "Research Areas",
+    "text": "Research Areas\n\nHigher Education\nEducational offerings, access, student retention, and educational outcomes.\n\n\nHuman Capital\nProfessional training, skills, employability, and productivity.\n\n\nRegional Economic Development\nInnovation, competitiveness, labor markets, and university-industry collaboration.\n\n\nEducational Opportunities\nAccess to higher education and socioeconomic and geographic conditions."
   },
   {
-    "objectID": "index.html#artículos",
-    "href": "index.html#artículos",
-    "title": "Inicio",
-    "section": "Artículos",
-    "text": "Artículos\nEste espacio está dedicado a investigaciones y textos académicos sobre educación superior, economía y desarrollo regional, con énfasis en el análisis cuantitativo y la reproducibilidad científica.\nConsultar artículos →"
+    "objectID": "index.html#articles",
+    "href": "index.html#articles",
+    "title": "Home",
+    "section": "Articles",
+    "text": "Articles\nThis section is dedicated to research and academic writing on higher education, economics, and regional development, with an emphasis on quantitative analysis and scientific reproducibility.\nView articles →"
   },
   {
-    "objectID": "index.html#metodología-de-trabajo",
-    "href": "index.html#metodología-de-trabajo",
-    "title": "Inicio",
-    "section": "Metodología de trabajo",
-    "text": "Metodología de trabajo\nEl trabajo se organiza mediante un ciclo iterativo de investigación que comprende la identificación del problema, la revisión de la literatura, el diseño metodológico, el análisis de datos y la comunicación de resultados. Los métodos se seleccionan de acuerdo con las preguntas de investigación y la evidencia disponible.\nConsultar metodología →"
+    "objectID": "index.html#research-methodology",
+    "href": "index.html#research-methodology",
+    "title": "Home",
+    "section": "Research Methodology",
+    "text": "Research Methodology\nMy work follows an iterative research cycle that encompasses problem identification, literature review, research design, data analysis, and the communication of findings. Methods are selected according to the research questions and the available evidence.\nView methodology →"
   },
   {
     "objectID": "herramientas.html",
     "href": "herramientas.html",
-    "title": "Herramientas",
+    "title": "Tools",
     "section": "",
-    "text": "Colección de paquetes de R para la importación, transformación, visualización y análisis de datos.\n\n  dplyr \n  ggplot2 \n  tidyr \n  readr \n  purrr \n  tibble \n  stringr \n  forcats \n  lubridate"
+    "text": "A collection of R packages for data import, transformation, visualization, and analysis.\n\n  dplyr \n  ggplot2 \n  tidyr \n  readr \n  purrr \n  tibble \n  stringr \n  forcats \n  lubridate"
   },
   {
-    "objectID": "metodologia.html#principios-transversales",
-    "href": "metodologia.html#principios-transversales",
-    "title": "Metodología",
-    "section": "Principios transversales",
-    "text": "Principios transversales\nÉtica. Proteger la privacidad y los derechos de las personas, respetar las condiciones de acceso y uso de los datos y actuar con integridad científica.\nRigor metodológico. Asegurar la coherencia entre las preguntas, el diseño, los métodos, la evidencia y las conclusiones.\nTransparencia. Documentar las fuentes, las decisiones metodológicas, los supuestos y las limitaciones, incluyendo los resultados que no respaldan las expectativas iniciales.\nReproducibilidad. Conservar y organizar los datos, el código y la documentación necesarios para verificar los resultados computacionales, y compartirlos cuando las condiciones de acceso, privacidad y licenciamiento lo permitan."
+    "objectID": "metodologia.html#guiding-principles",
+    "href": "metodologia.html#guiding-principles",
+    "title": "Methodology",
+    "section": "Guiding Principles",
+    "text": "Guiding Principles\nEthics. Protect individuals’ privacy and rights, respect the conditions governing data access and use, and uphold scientific integrity.\nMethodological Rigor. Ensure consistency among research questions, design, methods, evidence, and conclusions.\nTransparency. Document sources, methodological decisions, assumptions, and limitations, including results that do not support initial expectations.\nReproducibility. Preserve and organize the data, code, and documentation needed to verify computational results, and share them when access, privacy, and licensing conditions permit."
   }
 ]
