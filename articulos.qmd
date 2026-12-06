@@ -2,3 +2,36 @@
 title: "Articles"
 ---
 
+## Higher Education
+
+**Community College Transfer Pathways in Southern California**
+
+
+An exploration of transfer pathways from community colleges to four-year universities and the factors associated with successful transfer.
+
+## Human Capital
+
+**Skills Development and Labor Market Outcomes**
+
+
+An examination of the relationship between skills development, educational training, employment, and earnings.
+
+## Regional Economic Development
+
+**Higher Education and Regional Economic Development in San Diego**
+
+
+An exploration of the relationship between higher education institutions, regional workforce needs, and economic development.
+
+## Educational Opportunities
+
+[**Expanding Educational Opportunities Through Hip-Hop: A Creative Process-Based Learning Framework**](articulos/hip-hop-based-education.qmd)
+
+Edgar Morales · December 6, 2026 · Conceptual framework proposal (working paper)
+
+A proposed model for supporting the discovery of educational opportunities through hip-hop creative processes, observational learning, and short-form digital demonstrations.
+
+**Educational Aspirations Among First-Generation College Students**
+
+
+An exploration of educational aspirations and the factors that shape the academic pathways of first-generation college students.
