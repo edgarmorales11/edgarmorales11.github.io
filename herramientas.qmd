@@ -1,56 +1,56 @@
 
 ---
-title: "Herramientas"
+title: "Tools"
 ---
 
 
 
-Colección de paquetes de R para la importación, transformación, visualización y análisis de datos.
+A collection of R packages for data import, transformation, visualization, and analysis.
 
 ::: {.paquetes-grid}
 
 <a href="https://dplyr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/dplyr/main/man/figures/logo.png" alt="Logotipo de dplyr">
+  <img src="https://raw.githubusercontent.com/tidyverse/dplyr/main/man/figures/logo.png" alt="dplyr logo">
   <span>dplyr</span>
 </a>
 
 <a href="https://ggplot2.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/ggplot2/main/man/figures/logo.png" alt="Logotipo de ggplot2">
+  <img src="https://raw.githubusercontent.com/tidyverse/ggplot2/main/man/figures/logo.png" alt="ggplot2 logo">
   <span>ggplot2</span>
 </a>
 
 <a href="https://tidyr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/tidyr/main/man/figures/logo.png" alt="Logotipo de tidyr">
+  <img src="https://raw.githubusercontent.com/tidyverse/tidyr/main/man/figures/logo.png" alt="tidyr logo">
   <span>tidyr</span>
 </a>
 
 <a href="https://readr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/readr/main/man/figures/logo.png" alt="Logotipo de readr">
+  <img src="https://raw.githubusercontent.com/tidyverse/readr/main/man/figures/logo.png" alt="readr logo">
   <span>readr</span>
 </a>
 
 <a href="https://purrr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/purrr/main/man/figures/logo.png" alt="Logotipo de purrr">
+  <img src="https://raw.githubusercontent.com/tidyverse/purrr/main/man/figures/logo.png" alt="purrr logo">
   <span>purrr</span>
 </a>
 
 <a href="https://tibble.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/tibble/main/man/figures/logo.png" alt="Logotipo de tibble">
+  <img src="https://raw.githubusercontent.com/tidyverse/tibble/main/man/figures/logo.png" alt="tibble logo">
   <span>tibble</span>
 </a>
 
 <a href="https://stringr.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/stringr/main/man/figures/logo.png" alt="Logotipo de stringr">
+  <img src="https://raw.githubusercontent.com/tidyverse/stringr/main/man/figures/logo.png" alt="stringr logo">
   <span>stringr</span>
 </a>
 
 <a href="https://forcats.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/forcats/main/man/figures/logo.png" alt="Logotipo de forcats">
+  <img src="https://raw.githubusercontent.com/tidyverse/forcats/main/man/figures/logo.png" alt="forcats logo">
   <span>forcats</span>
 </a>
 
 <a href="https://lubridate.tidyverse.org/" target="_blank" rel="noopener noreferrer" class="paquete">
-  <img src="https://raw.githubusercontent.com/tidyverse/lubridate/main/man/figures/logo.png" alt="Logotipo de lubridate">
+  <img src="https://raw.githubusercontent.com/tidyverse/lubridate/main/man/figures/logo.png" alt="lubridate logo">
   <span>lubridate</span>
 </a>
 

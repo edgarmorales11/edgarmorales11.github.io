@@ -1,4 +1,6 @@
 
+lang: en-US
+
 project:
   type: website
 
@@ -9,13 +11,13 @@ website:
     foreground: dark
     right:
       - href: index.qmd
-        text: Inicio
+        text: Home
       - href: articulos.qmd
-        text: Artículos
+        text: Articles
       - href: metodologia.qmd
-        text: Metodología
+        text: Methodology
       - href: herramientas.qmd
-        text: Herramientas
+        text: Tools
       - href: sobre-mi.qmd
         text: Bio
       

@@ -1,5 +1,5 @@
 ---
-title: "Inicio"
+title: "Home"
 title-block-style: none
 page-layout: full
 ---
@@ -9,55 +9,55 @@ page-layout: full
 ::: {.hero}
 
 ::: {.hero-label}
-EDUCACIÓN / ECONOMÍA / ESTADÍSTICA
+EDUCATION / ECONOMICS / STATISTICS
 :::
 
-# Investigación cuantitativa en educación superior y desarrollo económico
+# Quantitative Research in Higher Education and Economic Development
 
-Estudio la relación entre las universidades y el desarrollo económico regional mediante métodos cuantitativos, con énfasis en el rigor metodológico y la reproducibilidad científica.
+I study the relationship between universities and regional economic development using quantitative methods, with an emphasis on methodological rigor and scientific reproducibility.
 
 ::: {.hero-actions}
-[Explorar artículos](articulos.qmd){.btn .btn-primary}
+[Explore articles](articulos.qmd){.btn .btn-primary}
 
-[Conocer la metodología](metodologia.qmd){.btn .btn-outline-secondary}
+[Explore the methodology](metodologia.qmd){.btn .btn-outline-secondary}
 :::
 
 :::
 
 ---
 
-## Ejes de investigación
+## Research Areas
 
-### Educación superior
+### Higher Education
 
-Oferta educativa, cobertura, permanencia y resultados educativos.
+Educational offerings, access, student retention, and educational outcomes.
 
-### Capital humano
+### Human Capital
 
-Formación profesional, competencias, empleabilidad y productividad.
+Professional training, skills, employability, and productivity.
 
-### Desarrollo económico regional
+### Regional Economic Development
 
-Innovación, competitividad, mercado laboral y vinculación universidad-empresa.
+Innovation, competitiveness, labor markets, and university-industry collaboration.
 
-### Oportunidades educativas
+### Educational Opportunities
 
-Acceso a la educación superior y condiciones socioeconómicas y territoriales.
-
----
-
-## Artículos
-
-Este espacio está dedicado a investigaciones y textos académicos sobre educación superior, economía y desarrollo regional, con énfasis en el análisis cuantitativo y la reproducibilidad científica.
-
-[Consultar artículos →](articulos.qmd)
+Access to higher education and socioeconomic and geographic conditions.
 
 ---
 
-## Metodología de trabajo
+## Articles
 
-El trabajo se organiza mediante un ciclo iterativo de investigación que comprende la identificación del problema, la revisión de la literatura, el diseño metodológico, el análisis de datos y la comunicación de resultados. Los métodos se seleccionan de acuerdo con las preguntas de investigación y la evidencia disponible.
+This section is dedicated to research and academic writing on higher education, economics, and regional development, with an emphasis on quantitative analysis and scientific reproducibility.
 
-[Consultar metodología →](metodologia.qmd)
+[View articles →](articulos.qmd)
+
+---
+
+## Research Methodology
+
+My work follows an iterative research cycle that encompasses problem identification, literature review, research design, data analysis, and the communication of findings. Methods are selected according to the research questions and the available evidence.
+
+[View methodology →](metodologia.qmd)
 
 ::::
