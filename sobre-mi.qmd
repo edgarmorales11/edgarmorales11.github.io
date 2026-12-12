@@ -8,7 +8,7 @@ title: "Bio"
 </div>
 
 
-I hold a bachelor's degree in Computer Systems from Universidad Autónoma de Baja California (UABC), with graduate studies in Business Administration at Pacífico Universidad. My academic background combines information systems, programming, and organizational management, with a particular interest in data analysis and its application to decision-making.
+I hold a bachelor's degree in Computer Systems from Universidad Autónoma de Baja California (UABC), with graduate studies in Business Administration at Pacífico Universidad. I also completed diploma program in Marketing and Advertising Design at Universidad Iberoamericana. My academic background combines information systems, programming, organizational management, marketing, and design, with a particular interest in data analysis and its application to decision-making.
 
 My professional career began with a systems integration project for the public and rural telephone services division of Teléfonos de México in northwestern Mexico. The project involved integrating multiple databases and developing a dashboard of performance indicators to help management access and analyze information for decision-making.
 

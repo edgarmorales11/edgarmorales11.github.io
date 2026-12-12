@@ -4,7 +4,7 @@
     "href": "sobre-mi.html",
     "title": "Bio",
     "section": "",
-    "text": "I hold a bachelor’s degree in Computer Systems from Universidad Autónoma de Baja California (UABC), with graduate studies in Business Administration at Pacífico Universidad. My academic background combines information systems, programming, and organizational management, with a particular interest in data analysis and its application to decision-making.\nMy professional career began with a systems integration project for the public and rural telephone services division of Teléfonos de México in northwestern Mexico. The project involved integrating multiple databases and developing a dashboard of performance indicators to help management access and analyze information for decision-making.\nA significant part of my professional career has been in higher education. At Pacífico Universidad, I worked to establish a market for the MBA program among healthcare professionals and served as Continuing Education Coordinator. At CETYS Universidad, I coordinated a nationwide educational outreach project associated with an economic development initiative in Baja California aimed at attracting and developing talent to meet the needs of regional industry. This project gave me the opportunity to travel to cities across Mexico, speak with students, and gain firsthand insight into economic and educational conditions in different parts of the country.\nThese experiences sparked my interest in geographic disparities, educational opportunities, and the social and economic factors that shape regional development. They led me to seek a deeper understanding of these phenomena through the systematic study of data and empirical evidence.\nMy current research interests focus on higher education and regional economic development, particularly human capital formation, the relationship between universities and the broader economy, innovation, and access to higher education. I seek to study these phenomena using statistical and computational methods, with an emphasis on drawing conclusions supported by evidence.\nI devote part of my time to independent research, sharing scientific knowledge, and preparing for university teaching.\nThis website is a space where I share my research, the methods I use, and my progress in studying higher education and economic development."
+    "text": "I hold a bachelor’s degree in Computer Systems from Universidad Autónoma de Baja California (UABC), with graduate studies in Business Administration at Pacífico Universidad. I also completed diploma program in Marketing and Advertising Design at Universidad Iberoamericana. My academic background combines information systems, programming, organizational management, marketing, and design, with a particular interest in data analysis and its application to decision-making.\nMy professional career began with a systems integration project for the public and rural telephone services division of Teléfonos de México in northwestern Mexico. The project involved integrating multiple databases and developing a dashboard of performance indicators to help management access and analyze information for decision-making.\nA significant part of my professional career has been in higher education. At Pacífico Universidad, I worked to establish a market for the MBA program among healthcare professionals and served as Continuing Education Coordinator. At CETYS Universidad, I coordinated a nationwide educational outreach project associated with an economic development initiative in Baja California aimed at attracting and developing talent to meet the needs of regional industry. This project gave me the opportunity to travel to cities across Mexico, speak with students, and gain firsthand insight into economic and educational conditions in different parts of the country.\nThese experiences sparked my interest in geographic disparities, educational opportunities, and the social and economic factors that shape regional development. They led me to seek a deeper understanding of these phenomena through the systematic study of data and empirical evidence.\nMy current research interests focus on higher education and regional economic development, particularly human capital formation, the relationship between universities and the broader economy, innovation, and access to higher education. I seek to study these phenomena using statistical and computational methods, with an emphasis on drawing conclusions supported by evidence.\nI devote part of my time to independent research, sharing scientific knowledge, and preparing for university teaching.\nThis website is a space where I share my research, the methods I use, and my progress in studying higher education and economic development."
   },
   {
     "objectID": "index.html#research-areas",
@@ -33,6 +33,27 @@
     "title": "Articles",
     "section": "",
     "text": "Community College Transfer Pathways in Southern California\nAn exploration of transfer pathways from community colleges to four-year universities and the factors associated with successful transfer."
+  },
+  {
+    "objectID": "articulos.html#higher-education",
+    "href": "articulos.html#higher-education",
+    "title": "Articles",
+    "section": "",
+    "text": "Community College Transfer Pathways in Southern California\nAn exploration of transfer pathways from community colleges to four-year universities and the factors associated with successful transfer."
+  },
+  {
+    "objectID": "articulos.html#human-capital",
+    "href": "articulos.html#human-capital",
+    "title": "Articles",
+    "section": "Human Capital",
+    "text": "Human Capital\nSkills Development and Labor Market Outcomes\nAn examination of the relationship between skills development, educational training, employment, and earnings."
+  },
+  {
+    "objectID": "articulos.html#regional-economic-development",
+    "href": "articulos.html#regional-economic-development",
+    "title": "Articles",
+    "section": "Regional Economic Development",
+    "text": "Regional Economic Development\nHigher Education and Regional Economic Development in San Diego\nAn exploration of the relationship between higher education institutions, regional workforce needs, and economic development."
   },
   {
     "objectID": "articulos.html#educational-opportunities",
@@ -131,26 +152,5 @@
     "title": "Methodology",
     "section": "Guiding Principles",
     "text": "Guiding Principles\nEthics. Protect individuals’ privacy and rights, respect the conditions governing data access and use, and uphold scientific integrity.\nMethodological Rigor. Ensure consistency among research questions, design, methods, evidence, and conclusions.\nTransparency. Document sources, methodological decisions, assumptions, and limitations, including results that do not support initial expectations.\nReproducibility. Preserve and organize the data, code, and documentation needed to verify computational results, and share them when access, privacy, and licensing conditions permit."
-  },
-  {
-    "objectID": "articulos.html#higher-education",
-    "href": "articulos.html#higher-education",
-    "title": "Articles",
-    "section": "",
-    "text": "Community College Transfer Pathways in Southern California\nAn exploration of transfer pathways from community colleges to four-year universities and the factors associated with successful transfer."
-  },
-  {
-    "objectID": "articulos.html#human-capital",
-    "href": "articulos.html#human-capital",
-    "title": "Articles",
-    "section": "Human Capital",
-    "text": "Human Capital\nSkills Development and Labor Market Outcomes\nAn examination of the relationship between skills development, educational training, employment, and earnings."
-  },
-  {
-    "objectID": "articulos.html#regional-economic-development",
-    "href": "articulos.html#regional-economic-development",
-    "title": "Articles",
-    "section": "Regional Economic Development",
-    "text": "Regional Economic Development\nHigher Education and Regional Economic Development in San Diego\nAn exploration of the relationship between higher education institutions, regional workforce needs, and economic development."
   }
 ]
